@@ -1,0 +1,251 @@
+{
+ "appearance_error": null,
+ "roles": [
+  {
+   "feet_centre": [
+    0.0001,
+    -0.0001,
+    -0.0003
+   ],
+   "EZ_Role": "worker",
+   "bbox_min": [
+    -0.308,
+    -0.3997,
+    -0.0003
+   ],
+   "baton_triangles": 0,
+   "checks": {
+    "vest": true,
+    "signal_method": true,
+    "stature_5ft7_to_5ft9": true,
+    "on_ground": true,
+    "batons": true,
+    "ez_role": true,
+    "feet_at_origin": true,
+    "only_own_role_visible": true
+   },
+   "role": 1,
+   "visible_roles": [
+    1
+   ],
+   "bbox_max": [
+    0.3023,
+    0.3993,
+    1.7626
+   ],
+   "visible_elements": 1,
+   "vest_material": "WK_Vest_YellowGreen",
+   "EZ_SignalMethodEstablished": 0,
+   "head_top": 1.7389,
+   "helmet_top": 1.7626,
+   "triangles": 67425
+  },
+  {
+   "feet_centre": [
+    -0.0,
+    -0.0,
+    -0.0001
+   ],
+   "EZ_Role": "guide",
+   "bbox_min": [
+    -0.8894,
+    -0.2042,
+    -0.0001
+   ],
+   "baton_triangles": 0,
+   "checks": {
+    "vest": true,
+    "signal_method": true,
+    "stature_5ft7_to_5ft9": true,
+    "on_ground": true,
+    "batons": true,
+    "ez_role": true,
+    "feet_at_origin": true,
+    "only_own_role_visible": true
+   },
+   "role": 2,
+   "visible_roles": [
+    2
+   ],
+   "bbox_max": [
+    0.3938,
+    0.178,
+    1.7601
+   ],
+   "visible_elements": 1,
+   "vest_material": "WK_Vest_YellowGreen",
+   "EZ_SignalMethodEstablished": 1,
+   "head_top": 1.7359,
+   "helmet_top": 1.7601,
+   "triangles": 67597
+  },
+  {
+   "feet_centre": [
+    -0.0,
+    -0.0,
+    -0.0001
+   ],
+   "EZ_Role": "signal_person",
+   "bbox_min": [
+    -0.3601,
+    -0.2042,
+    -0.0001
+   ],
+   "baton_triangles": 856,
+   "checks": {
+    "vest": true,
+    "signal_method": true,
+    "stature_5ft7_to_5ft9": true,
+    "on_ground": true,
+    "batons": true,
+    "ez_role": true,
+    "feet_at_origin": true,
+    "only_own_role_visible": true
+   },
+   "role": 3,
+   "visible_roles": [
+    3
+   ],
+   "bbox_max": [
+    0.3601,
+    0.1779,
+    2.4132
+   ],
+   "visible_elements": 1,
+   "vest_material": "WK_Vest_Orange",
+   "EZ_SignalMethodEstablished": 1,
+   "head_top": 1.735,
+   "helmet_top": 1.7592,
+   "triangles": 68633
+  }
+ ],
+ "elements": 3,
+ "skipped_tiny_triangles": 2,
+ "flex_zone": {
+  "r1": 1.0,
+  "r0": 0.6,
+  "ok": true
+ },
+ "nested": {
+  "1": {
+   "triangles": 67425,
+   "parts": 17,
+   "file": "D:\\BIM TWIN RESEARCH\\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\\04_scenes\\revit\\families\\nested\\ANSORI_Site_Worker_Role1_Mesh.rfa"
+  },
+  "2": {
+   "triangles": 67597,
+   "parts": 18,
+   "file": "D:\\BIM TWIN RESEARCH\\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\\04_scenes\\revit\\families\\nested\\ANSORI_Site_Worker_Role2_Mesh.rfa"
+  },
+  "3": {
+   "triangles": 68633,
+   "parts": 24,
+   "file": "D:\\BIM TWIN RESEARCH\\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\\04_scenes\\revit\\families\\nested\\ANSORI_Site_Worker_Role3_Mesh.rfa"
+  }
+ },
+ "info": {
+  "1": {
+   "print": false,
+   "helmet_top_m": 1.7625,
+   "bbox_max": [
+    0.3022,
+    0.3989,
+    1.7625
+   ],
+   "bbox_min": [
+    -0.3079,
+    -0.3995,
+    0.0
+   ],
+   "revit_triangles": 67425,
+   "eye_height_m": 1.6242,
+   "head_top_m": 1.7382
+  },
+  "2": {
+   "print": true,
+   "helmet_top_m": 1.7598,
+   "bbox_max": [
+    0.3938,
+    0.1776,
+    1.7598
+   ],
+   "bbox_min": [
+    -0.8893,
+    -0.2004,
+    0.0
+   ],
+   "revit_triangles": 67597,
+   "eye_height_m": 1.6259,
+   "head_top_m": 1.7346
+  },
+  "3": {
+   "print": true,
+   "helmet_top_m": 1.7589,
+   "bbox_max": [
+    0.36,
+    0.1775,
+    2.4132
+   ],
+   "bbox_min": [
+    -0.36,
+    -0.2005,
+    0.0
+   ],
+   "revit_triangles": 68635,
+   "eye_height_m": 1.625,
+   "head_top_m": 1.7337
+  }
+ },
+ "kinds": {
+  "FamilyInstance": 3,
+  "Extrusion": 1
+ },
+ "appearance_assets": 76,
+ "file_mb": 12.99,
+ "version_file": "D:\\BIM TWIN RESEARCH\\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\\04_scenes\\revit\\families\\ANSORI_Site_Worker_v09.rfa",
+ "reopen": {
+  "rotation_deg": 30,
+  "placed_at": [
+   12.0,
+   7.5,
+   0.0
+  ],
+  "placed": {
+   "1": {
+    "feet_centre": [
+     12.003,
+     7.5,
+     -0.0003
+    ],
+    "top": 1.763,
+    "triangles": 67425,
+    "signal": 0,
+    "EZ_Role": "worker"
+   },
+   "2": {
+    "feet_centre": [
+     12.008,
+     7.499,
+     -0.0001
+    ],
+    "top": 1.76,
+    "triangles": 67597,
+    "signal": 1,
+    "EZ_Role": "guide"
+   },
+   "3": {
+    "feet_centre": [
+     12.007,
+     7.499,
+     -0.0001
+    ],
+    "top": 2.413,
+    "triangles": 68633,
+    "signal": 1,
+    "EZ_Role": "signal_person"
+   }
+  },
+  "parameters": 24,
+  "directshapes": 0
+ }
+}

@@ -1,0 +1,25 @@
+Parameter,Instance,Shared,Group,Default,Formula
+Default Elevation,False,False,Constraints,0.0,
+Personal_Zone_Radius,True,False,Constraints,0.6,
+Worker_Role,True,False,Constraints,1,
+EZ_EyeHeight,True,True,Data,1.63,
+EZ_SignalMethodEstablished,True,True,Data,0,"or(Worker_Role = 2, Worker_Role = 3)"
+Personal_Zone_Radius_Inner,True,False,Dimensions,0.57,Personal_Zone_Radius - 30 mm
+EZ_AssignedTo,True,True,Identity Data,,
+EZ_Class,True,True,Identity Data,person,
+EZ_ID,True,True,Identity Data,PER-01,
+EZ_Role,True,True,Identity Data,worker,"if(Worker_Role = 2, ""guide"", if(Worker_Role = 3, ""signal_person"", ""worker""))"
+Type Image,False,False,Identity Data,,
+Keynote,False,False,Identity Data,,
+Model,False,False,Identity Data,,
+Manufacturer,False,False,Identity Data,,
+Type Comments,False,False,Identity Data,,
+URL,False,False,Identity Data,,
+Description,False,False,Identity Data,,
+Assembly Code,False,False,Identity Data,,
+Cost,False,False,Identity Data,,
+Type IFC Predefined Type,False,False,IFC Parameters,,
+Export Type to IFC As,False,False,IFC Parameters,,
+Role_Is_General,True,False,Visibility,1,"not(or(Worker_Role = 2, Worker_Role = 3))"
+Role_Is_Guide,True,False,Visibility,0,Worker_Role = 2
+Role_Is_Signal,True,False,Visibility,0,Worker_Role = 3

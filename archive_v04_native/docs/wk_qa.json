@@ -1,0 +1,250 @@
+{
+ "reopen": {
+  "placed_footprint_centre": [
+   12.0,
+   7.5,
+   0.0
+  ],
+  "placed_height": 2.485,
+  "placed_EZ_Role": "signal_person",
+  "placed_signal_method": 1,
+  "hyundai": [],
+  "placed_at": [
+   12.0,
+   7.5,
+   0.0
+  ],
+  "model_text": [
+   "ANSORI",
+   "유도자",
+   "신호수",
+   "유도자",
+   "신호수"
+  ],
+  "sole_solids": 2,
+  "parameters": 38
+ },
+ "flex_zone": {
+  "before": 0.6,
+  "ok": true,
+  "after": 1.0
+ },
+ "roles": [
+  {
+   "solids": 119,
+   "EZ_Role": "worker",
+   "bbox_min": [
+    -0.2614,
+    -0.1491,
+    0.0
+   ],
+   "items": [],
+   "vest": [
+    "VestMaterial_General"
+   ],
+   "grip_overlap_m3": {},
+   "lod_elements": {
+    "Fine": 119,
+    "Medium": 99,
+    "Coarse": 81
+   },
+   "EZ_EyeHeight": 1.61,
+   "checks": {
+    "connected": true,
+    "print": true,
+    "signal_method": true,
+    "grip": true,
+    "feet_at_origin": true,
+    "vest": true,
+    "helmet": true,
+    "items": true,
+    "ez_role": true,
+    "on_ground": true
+   },
+   "prints": [
+    "print_gen"
+   ],
+   "ok": true,
+   "footprint_centre": [
+    0.0,
+    0.0
+   ],
+   "components": 1,
+   "role": 1,
+   "footprint_size": [
+    0.315,
+    0.298
+   ],
+   "bbox_max": [
+    0.2614,
+    0.1829,
+    1.8166
+   ],
+   "detached": [],
+   "helmet": [
+    "HelmetMaterial_General"
+   ],
+   "elements_visible": 119,
+   "EZ_SignalMethodEstablished": 0,
+   "sole_zmin": 0.0
+  },
+  {
+   "solids": 123,
+   "EZ_Role": "guide",
+   "bbox_min": [
+    -0.5268,
+    -0.2226,
+    0.0
+   ],
+   "items": [
+    "baton",
+    "radio"
+   ],
+   "vest": [
+    "VestMaterial_Guide"
+   ],
+   "grip_overlap_m3": {
+    "baton_handle": 5.2e-05
+   },
+   "lod_elements": {
+    "Fine": 123,
+    "Medium": 101,
+    "Coarse": 82
+   },
+   "EZ_EyeHeight": 1.61,
+   "checks": {
+    "connected": true,
+    "print": true,
+    "signal_method": true,
+    "grip": true,
+    "feet_at_origin": true,
+    "vest": true,
+    "helmet": true,
+    "items": true,
+    "ez_role": true,
+    "on_ground": true
+   },
+   "prints": [
+    "chest_gui",
+    "print_gui"
+   ],
+   "ok": true,
+   "footprint_centre": [
+    0.0,
+    0.0
+   ],
+   "components": 1,
+   "role": 2,
+   "footprint_size": [
+    0.315,
+    0.298
+   ],
+   "bbox_max": [
+    0.2614,
+    0.1829,
+    2.173
+   ],
+   "detached": [],
+   "helmet": [
+    "HelmetMaterial_Guide_Signal"
+   ],
+   "elements_visible": 123,
+   "EZ_SignalMethodEstablished": 1,
+   "sole_zmin": 0.0
+  },
+  {
+   "solids": 125,
+   "EZ_Role": "signal_person",
+   "bbox_min": [
+    -0.7881,
+    -0.1491,
+    0.0
+   ],
+   "items": [
+    "flag",
+    "lanyard",
+    "radio",
+    "whistle"
+   ],
+   "vest": [
+    "VestMaterial_Signal"
+   ],
+   "grip_overlap_m3": {
+    "flag_pole": 1.41e-05
+   },
+   "lod_elements": {
+    "Fine": 125,
+    "Medium": 101,
+    "Coarse": 82
+   },
+   "EZ_EyeHeight": 1.61,
+   "checks": {
+    "connected": true,
+    "print": true,
+    "signal_method": true,
+    "grip": true,
+    "feet_at_origin": true,
+    "vest": true,
+    "helmet": true,
+    "items": true,
+    "ez_role": true,
+    "on_ground": true
+   },
+   "prints": [
+    "chest_sig",
+    "print_sig"
+   ],
+   "ok": true,
+   "footprint_centre": [
+    0.0,
+    0.0
+   ],
+   "components": 1,
+   "role": 3,
+   "footprint_size": [
+    0.315,
+    0.298
+   ],
+   "bbox_max": [
+    0.8884,
+    0.1829,
+    2.4848
+   ],
+   "detached": [],
+   "helmet": [
+    "HelmetMaterial_Guide_Signal"
+   ],
+   "elements_visible": 125,
+   "EZ_SignalMethodEstablished": 1,
+   "sole_zmin": 0.0
+  }
+ ],
+ "materials_used": [
+  "WK_Baton_Handle",
+  "WK_Baton_Light",
+  "WK_Belt_Black",
+  "WK_Boot_Leather",
+  "WK_Buckle_Steel",
+  "WK_Eye",
+  "WK_Flag_Pole",
+  "WK_Flag_Red",
+  "WK_Glove_Grey",
+  "WK_Hair",
+  "WK_Helmet_Harness",
+  "WK_Helmet_White",
+  "WK_Helmet_Yellow",
+  "WK_Jacket_Navy",
+  "WK_Print_Black",
+  "WK_Print_White",
+  "WK_Radio_Black",
+  "WK_Reflective_Silver",
+  "WK_Skin",
+  "WK_Sole_Rubber",
+  "WK_Trousers_Navy",
+  "WK_Vest_Orange",
+  "WK_Vest_Red",
+  "WK_Vest_YellowGreen",
+  "WK_Whistle"
+ ],
+ "version_file": "D:\\BIM TWIN RESEARCH\\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\\04_scenes\\revit\\families\\ANSORI_Site_Worker_v04.rfa"
+}

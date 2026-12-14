@@ -1,0 +1,323 @@
+{
+ "lod_elements_all_roles": {
+  "Fine": 196, 
+  "Medium": 169, 
+  "Coarse": 133
+ }, 
+ "params": [
+  {
+   "value": "worker", 
+   "shared": true, 
+   "group": "Identity Data", 
+   "formula": "if(Worker_Role = 2, \"guide\", if(Worker_Role = 3, \"signal_person\", \"worker\"))", 
+   "instance": true, 
+   "name": "EZ_Role"
+  }, 
+  {
+   "value": "WK_Glove_Grey", 
+   "shared": false, 
+   "group": "Materials and Finishes", 
+   "formula": null, 
+   "instance": true, 
+   "name": "GloveMaterial"
+  }, 
+  {
+   "value": "WK_Jacket_Navy", 
+   "shared": false, 
+   "group": "Materials and Finishes", 
+   "formula": null, 
+   "instance": true, 
+   "name": "WorkwearMaterial"
+  }, 
+  {
+   "value": null, 
+   "shared": false, 
+   "group": "Identity Data", 
+   "formula": null, 
+   "instance": false, 
+   "name": "URL"
+  }, 
+  {
+   "value": null, 
+   "shared": false, 
+   "group": "Identity Data", 
+   "formula": null, 
+   "instance": false, 
+   "name": "Manufacturer"
+  }, 
+  {
+   "value": 1, 
+   "shared": false, 
+   "group": "Constraints", 
+   "formula": null, 
+   "instance": true, 
+   "name": "Worker_Role"
+  }, 
+  {
+   "value": 0.0, 
+   "shared": false, 
+   "group": "Constraints", 
+   "formula": null, 
+   "instance": false, 
+   "name": "Default Elevation"
+  }, 
+  {
+   "value": 0.56999999999999995, 
+   "shared": false, 
+   "group": "Dimensions", 
+   "formula": "Personal_Zone_Radius - 30 mm", 
+   "instance": true, 
+   "name": "Personal_Zone_Radius_Inner"
+  }, 
+  {
+   "value": "WK_Vest_Red", 
+   "shared": false, 
+   "group": "Materials and Finishes", 
+   "formula": null, 
+   "instance": true, 
+   "name": "VestMaterial_Signal"
+  }, 
+  {
+   "value": "PER-01", 
+   "shared": true, 
+   "group": "Identity Data", 
+   "formula": null, 
+   "instance": true, 
+   "name": "EZ_ID"
+  }, 
+  {
+   "value": 0, 
+   "shared": true, 
+   "group": "Data", 
+   "formula": "or(Worker_Role = 2, Worker_Role = 3)", 
+   "instance": true, 
+   "name": "EZ_SignalMethodEstablished"
+  }, 
+  {
+   "value": 1, 
+   "shared": false, 
+   "group": "Visibility", 
+   "formula": "not(Worker_Role = 3)", 
+   "instance": true, 
+   "name": "Role_General_Or_Guide"
+  }, 
+  {
+   "value": "WK_Helmet_Yellow", 
+   "shared": false, 
+   "group": "Materials and Finishes", 
+   "formula": null, 
+   "instance": true, 
+   "name": "HelmetMaterial_General"
+  }, 
+  {
+   "value": null, 
+   "shared": false, 
+   "group": "Identity Data", 
+   "formula": null, 
+   "instance": false, 
+   "name": "Type Image"
+  }, 
+  {
+   "value": "WK_Helmet_White", 
+   "shared": false, 
+   "group": "Materials and Finishes", 
+   "formula": null, 
+   "instance": true, 
+   "name": "HelmetMaterial_Guide_Signal"
+  }, 
+  {
+   "value": null, 
+   "shared": false, 
+   "group": "IFC Parameters", 
+   "formula": null, 
+   "instance": false, 
+   "name": "Export Type to IFC As"
+  }, 
+  {
+   "value": "WK_Vest_Orange", 
+   "shared": false, 
+   "group": "Materials and Finishes", 
+   "formula": null, 
+   "instance": true, 
+   "name": "VestMaterial_Guide"
+  }, 
+  {
+   "value": 1, 
+   "shared": false, 
+   "group": "Visibility", 
+   "formula": "not(or(Worker_Role = 2, Worker_Role = 3))", 
+   "instance": true, 
+   "name": "Helmet_Is_Yellow"
+  }, 
+  {
+   "value": "person", 
+   "shared": true, 
+   "group": "Identity Data", 
+   "formula": null, 
+   "instance": true, 
+   "name": "EZ_Class"
+  }, 
+  {
+   "value": "WK_Boot_Leather", 
+   "shared": false, 
+   "group": "Materials and Finishes", 
+   "formula": null, 
+   "instance": true, 
+   "name": "BootMaterial"
+  }, 
+  {
+   "value": null, 
+   "shared": false, 
+   "group": "Identity Data", 
+   "formula": null, 
+   "instance": false, 
+   "name": "Description"
+  }, 
+  {
+   "value": null, 
+   "shared": false, 
+   "group": "Identity Data", 
+   "formula": null, 
+   "instance": false, 
+   "name": "Assembly Code"
+  }, 
+  {
+   "value": "WK_Vest_YellowGreen", 
+   "shared": false, 
+   "group": "Materials and Finishes", 
+   "formula": null, 
+   "instance": true, 
+   "name": "VestMaterial_General"
+  }, 
+  {
+   "value": 0, 
+   "shared": false, 
+   "group": "Visibility", 
+   "formula": "Worker_Role = 2", 
+   "instance": true, 
+   "name": "Role_Is_Guide"
+  }, 
+  {
+   "value": null, 
+   "shared": false, 
+   "group": "Identity Data", 
+   "formula": null, 
+   "instance": false, 
+   "name": "Cost"
+  }, 
+  {
+   "value": "WK_Reflective_Silver", 
+   "shared": false, 
+   "group": "Materials and Finishes", 
+   "formula": null, 
+   "instance": true, 
+   "name": "ReflectiveMaterial"
+  }, 
+  {
+   "value": 0.59999999999999998, 
+   "shared": false, 
+   "group": "Constraints", 
+   "formula": null, 
+   "instance": true, 
+   "name": "Personal_Zone_Radius"
+  }, 
+  {
+   "value": 0, 
+   "shared": false, 
+   "group": "Visibility", 
+   "formula": "Worker_Role = 3", 
+   "instance": true, 
+   "name": "Role_Is_Signal"
+  }, 
+  {
+   "value": null, 
+   "shared": false, 
+   "group": "Identity Data", 
+   "formula": null, 
+   "instance": false, 
+   "name": "Model"
+  }, 
+  {
+   "value": null, 
+   "shared": false, 
+   "group": "IFC Parameters", 
+   "formula": null, 
+   "instance": false, 
+   "name": "Type IFC Predefined Type"
+  }, 
+  {
+   "value": "WK_Trousers_Navy", 
+   "shared": false, 
+   "group": "Materials and Finishes", 
+   "formula": null, 
+   "instance": true, 
+   "name": "TrousersMaterial"
+  }, 
+  {
+   "value": null, 
+   "shared": false, 
+   "group": "Identity Data", 
+   "formula": null, 
+   "instance": false, 
+   "name": "Type Comments"
+  }, 
+  {
+   "value": 0, 
+   "shared": false, 
+   "group": "Visibility", 
+   "formula": "or(Worker_Role = 2, Worker_Role = 3)", 
+   "instance": true, 
+   "name": "Helmet_Is_White"
+  }, 
+  {
+   "value": "WK_Skin", 
+   "shared": false, 
+   "group": "Materials and Finishes", 
+   "formula": null, 
+   "instance": true, 
+   "name": "SkinMaterial"
+  }, 
+  {
+   "value": "", 
+   "shared": true, 
+   "group": "Identity Data", 
+   "formula": null, 
+   "instance": true, 
+   "name": "EZ_AssignedTo"
+  }, 
+  {
+   "value": 1, 
+   "shared": false, 
+   "group": "Visibility", 
+   "formula": "not(or(Worker_Role = 2, Worker_Role = 3))", 
+   "instance": true, 
+   "name": "Role_Is_General"
+  }, 
+  {
+   "value": 1.6100000000000001, 
+   "shared": true, 
+   "group": "Data", 
+   "formula": null, 
+   "instance": true, 
+   "name": "EZ_EyeHeight"
+  }, 
+  {
+   "value": null, 
+   "shared": false, 
+   "group": "Identity Data", 
+   "formula": null, 
+   "instance": false, 
+   "name": "Keynote"
+  }
+ ], 
+ "elements": 196, 
+ "element_kinds": {
+  "ModelText": 5, 
+  "ImportInstance": 0, 
+  "FreeFormElement": 0, 
+  "Revolution": 2, 
+  "DirectShape": 0, 
+  "Blend": 143, 
+  "Extrusion": 47
+ }
+}

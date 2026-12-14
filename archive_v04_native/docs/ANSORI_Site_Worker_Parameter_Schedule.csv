@@ -1,0 +1,39 @@
+Parameter,Instance,Shared,Group,Default,Formula
+EZ_Role,True,True,Identity Data,worker,"if(Worker_Role = 2, ""guide"", if(Worker_Role = 3, ""signal_person"", ""worker""))"
+GloveMaterial,True,False,Materials and Finishes,WK_Glove_Grey,
+WorkwearMaterial,True,False,Materials and Finishes,WK_Jacket_Navy,
+URL,False,False,Identity Data,,
+Manufacturer,False,False,Identity Data,,
+Worker_Role,True,False,Constraints,1,
+Default Elevation,False,False,Constraints,0.0,
+Personal_Zone_Radius_Inner,True,False,Dimensions,0.57,Personal_Zone_Radius - 30 mm
+VestMaterial_Signal,True,False,Materials and Finishes,WK_Vest_Red,
+EZ_ID,True,True,Identity Data,PER-01,
+EZ_SignalMethodEstablished,True,True,Data,0,"or(Worker_Role = 2, Worker_Role = 3)"
+Role_General_Or_Guide,True,False,Visibility,1,not(Worker_Role = 3)
+HelmetMaterial_General,True,False,Materials and Finishes,WK_Helmet_Yellow,
+Type Image,False,False,Identity Data,,
+HelmetMaterial_Guide_Signal,True,False,Materials and Finishes,WK_Helmet_White,
+Export Type to IFC As,False,False,IFC Parameters,,
+VestMaterial_Guide,True,False,Materials and Finishes,WK_Vest_Orange,
+Helmet_Is_Yellow,True,False,Visibility,1,"not(or(Worker_Role = 2, Worker_Role = 3))"
+EZ_Class,True,True,Identity Data,person,
+BootMaterial,True,False,Materials and Finishes,WK_Boot_Leather,
+Description,False,False,Identity Data,,
+Assembly Code,False,False,Identity Data,,
+VestMaterial_General,True,False,Materials and Finishes,WK_Vest_YellowGreen,
+Role_Is_Guide,True,False,Visibility,0,Worker_Role = 2
+Cost,False,False,Identity Data,,
+ReflectiveMaterial,True,False,Materials and Finishes,WK_Reflective_Silver,
+Personal_Zone_Radius,True,False,Constraints,0.6,
+Role_Is_Signal,True,False,Visibility,0,Worker_Role = 3
+Model,False,False,Identity Data,,
+Type IFC Predefined Type,False,False,IFC Parameters,,
+TrousersMaterial,True,False,Materials and Finishes,WK_Trousers_Navy,
+Type Comments,False,False,Identity Data,,
+Helmet_Is_White,True,False,Visibility,0,"or(Worker_Role = 2, Worker_Role = 3)"
+SkinMaterial,True,False,Materials and Finishes,WK_Skin,
+EZ_AssignedTo,True,True,Identity Data,,
+Role_Is_General,True,False,Visibility,1,"not(or(Worker_Role = 2, Worker_Role = 3))"
+EZ_EyeHeight,True,True,Data,1.61,
+Keynote,False,False,Identity Data,,
